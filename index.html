@@ -1,0 +1,664 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101828">
+  <meta name="description" content="PIXORA — Technology That Moves You. Explore smartphones, laptops, gaming, audio and premium electronics.">
+
+  <title>PIXORA | Technology That Moves You</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader">
+    <div class="loader-logo">PIXORA<span>.</span></div>
+    <p>TECHNOLOGY THAT MOVES YOU</p>
+  </div>
+
+  <!-- ANNOUNCEMENT -->
+  <div class="announcement">
+    <p>⚡ NEXT-GEN TECHNOLOGY · FREE SHIPPING ON ORDERS ABOVE ₹2,999</p>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+
+      <a href="#home" class="logo">
+        <img src="logo.png" alt="PIXORA Logo">
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#products" class="nav-link">Shop</a>
+        <a href="#deals" class="nav-link">Deals</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search">
+          <span>⌕</span>
+        </button>
+
+        <button class="icon-btn" id="wishlistButton" aria-label="Wishlist">
+          ♡ <span class="count" id="wishlistCount">0</span>
+        </button>
+
+        <button class="icon-btn cart-button" id="cartButton" aria-label="Shopping cart">
+          🛒 <span class="count" id="cartCount">0</span>
+        </button>
+
+        <button class="account-btn" id="accountButton">Account</button>
+      </div>
+
+    </div>
+
+    <div class="search-panel" id="searchPanel">
+      <div class="container search-inner">
+        <input type="search" id="searchInput" placeholder="Search smartphones, laptops, accessories...">
+        <button id="searchSubmit">Search ↗</button>
+        <button id="searchClose" aria-label="Close search">✕</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-background">
+        <img src="hero-electronics.png" alt="PIXORA premium electronics collection">
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <span class="hero-label">THE FUTURE IS HERE</span>
+
+        <h1>
+          Upgrade Your<br>
+          <span>Everyday.</span>
+        </h1>
+
+        <p>
+          Discover the latest technology, premium electronics
+          and smart devices designed to move your world forward.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#products" class="btn btn-primary">Explore Products ↗</a>
+          <a href="#categories" class="btn btn-outline">Browse Categories</a>
+        </div>
+
+        <div class="hero-features">
+          <span>✦ Premium Quality</span>
+          <span>✦ Secure Shopping</span>
+          <span>✦ Latest Technology</span>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>PIXORA TECHNOLOGY STORE</span>
+        <span>DISCOVER WHAT'S NEXT ↓</span>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="trust-bar">
+      <div class="container trust-grid">
+        <div><span>🚚</span><p><strong>Free Delivery</strong><small>On eligible orders</small></p></div>
+        <div><span>🛡️</span><p><strong>Secure Payments</strong><small>Protected checkout</small></p></div>
+        <div><span>↩</span><p><strong>Easy Returns</strong><small>Simple return process</small></p></div>
+        <div><span>✦</span><p><strong>Premium Products</strong><small>Quality technology</small></p></div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories section" id="categories">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-label">EXPLORE OUR COLLECTION</span>
+            <h2>Shop by <em>category.</em></h2>
+          </div>
+          <p>Find the technology that fits your lifestyle.</p>
+        </div>
+
+        <div class="category-grid">
+
+          <button class="category-card reveal" data-category="smartphones">
+            <img src="category-1.png" alt="Smartphones">
+            <span>01</span>
+            <div><h3>Smartphones</h3><small>Explore devices ↗</small></div>
+          </button>
+
+          <button class="category-card reveal" data-category="laptops">
+            <img src="category-2.png" alt="Laptops">
+            <span>02</span>
+            <div><h3>Laptops</h3><small>Explore devices ↗</small></div>
+          </button>
+
+          <button class="category-card reveal" data-category="audio">
+            <img src="category-3.png" alt="Headphones">
+            <span>03</span>
+            <div><h3>Audio</h3><small>Explore devices ↗</small></div>
+          </button>
+
+          <button class="category-card reveal" data-category="wearables">
+            <img src="category-4.png" alt="Smartwatches">
+            <span>04</span>
+            <div><h3>Wearables</h3><small>Explore devices ↗</small></div>
+          </button>
+
+          <button class="category-card reveal" data-category="gaming">
+            <img src="category-5.png" alt="Gaming">
+            <span>05</span>
+            <div><h3>Gaming</h3><small>Explore devices ↗</small></div>
+          </button>
+
+          <button class="category-card reveal" data-category="accessories">
+            <img src="category-6.png" alt="Accessories">
+            <span>06</span>
+            <div><h3>Accessories</h3><small>Explore devices ↗</small></div>
+          </button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="products-section section" id="products">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-label">THE PIXORA COLLECTION</span>
+            <h2>Technology, <em>reimagined.</em></h2>
+          </div>
+          <p>Explore our handpicked collection of modern devices.</p>
+        </div>
+
+        <div class="product-toolbar">
+          <div class="filter-tabs" id="filterTabs">
+            <button class="filter-tab active" data-category="all">All Products</button>
+            <button class="filter-tab" data-category="smartphones">Phones</button>
+            <button class="filter-tab" data-category="laptops">Laptops</button>
+            <button class="filter-tab" data-category="audio">Audio</button>
+            <button class="filter-tab" data-category="wearables">Wearables</button>
+            <button class="filter-tab" data-category="gaming">Gaming</button>
+            <button class="filter-tab" data-category="accessories">Accessories</button>
+          </div>
+
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="low-high">Price: Low to High</option>
+            <option value="high-low">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+          <article class="product-card reveal" data-id="1" data-name="Nova X Pro Smartphone" data-category="smartphones" data-price="64999" data-old-price="72999" data-image="product-1.png" data-rating="4.8" data-description="A premium smartphone featuring a brilliant display, advanced camera system and powerful performance.">
+            <div class="product-image">
+              <img src="product-1.png" alt="Nova X Pro Smartphone">
+              <span class="product-badge">BESTSELLER</span>
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">SMARTPHONES</span>
+              <h3>Nova X Pro Smartphone</h3>
+              <div class="rating">★★★★★ <small>4.8</small></div>
+              <div class="product-price"><strong>₹64,999</strong><del>₹72,999</del></div>
+              <button class="add-cart-btn">Add to Cart +</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-id="2" data-name="Pixel One Ultra" data-category="smartphones" data-price="79999" data-old-price="89999" data-image="product-2.png" data-rating="4.9" data-description="A flagship smartphone with premium design, advanced imaging and exceptional speed.">
+            <div class="product-image">
+              <img src="product-2.png" alt="Pixel One Ultra">
+              <span class="product-badge">NEW ARRIVAL</span>
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">SMARTPHONES</span>
+              <h3>Pixel One Ultra</h3>
+              <div class="rating">★★★★★ <small>4.9</small></div>
+              <div class="product-price"><strong>₹79,999</strong><del>₹89,999</del></div>
+              <button class="add-cart-btn">Add to Cart +</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-id="3" data-name="AirBook Pro 15" data-category="laptops" data-price="89999" data-old-price="99999" data-image="product-3.png" data-rating="4.7" data-description="A sleek productivity laptop built for creative work, multitasking and everyday performance.">
+            <div class="product-image">
+              <img src="product-3.png" alt="AirBook Pro 15">
+              <span class="product-badge">POPULAR</span>
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">LAPTOPS</span>
+              <h3>AirBook Pro 15</h3>
+              <div class="rating">★★★★★ <small>4.7</small></div>
+              <div class="product-price"><strong>₹89,999</strong><del>₹99,999</del></div>
+              <button class="add-cart-btn">Add to Cart +</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-id="4" data-name="Predator Gaming Laptop" data-category="laptops" data-price="114999" data-old-price="129999" data-image="product-4.png" data-rating="4.8" data-description="A performance-focused gaming laptop with powerful graphics and a high refresh rate display.">
+            <div class="product-image">
+              <img src="product-4.png" alt="Predator Gaming Laptop">
+              <span class="product-badge">GAMING</span>
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">LAPTOPS</span>
+              <h3>Predator Gaming Laptop</h3>
+              <div class="rating">★★★★★ <small>4.8</small></div>
+              <div class="product-price"><strong>₹1,14,999</strong><del>₹1,29,999</del></div>
+              <button class="add-cart-btn">Add to Cart +</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-id="5" data-name="Sonic Pro Headphones" data-category="audio" data-price="8999" data-old-price="11999" data-image="product-5.png" data-rating="4.6" data-description="Comfortable wireless headphones with immersive sound and active noise cancellation.">
+            <div class="product-image">
+              <img src="product-5.png" alt="Sonic Pro Headphones">
+              <span class="product-badge">SALE</span>
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">AUDIO</span>
+              <h3>Sonic Pro Headphones</h3>
+              <div class="rating">★★★★★ <small>4.6</small></div>
+              <div class="product-price"><strong>₹8,999</strong><del>₹11,999</del></div>
+              <button class="add-cart-btn">Add to Cart +</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-id="6" data-name="AirBeat Wireless Earbuds" data-category="audio" data-price="3499" data-old-price="4999" data-image="product-6.png" data-rating="4.5" data-description="Compact wireless earbuds with clear audio, comfortable fit and a portable charging case.">
+            <div class="product-image">
+              <img src="product-6.png" alt="AirBeat Wireless Earbuds">
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">AUDIO</span>
+              <h3>AirBeat Wireless Earbuds</h3>
+              <div class="rating">★★★★★ <small>4.5</small></div>
+              <div class="product-price"><strong>₹3,499</strong><del>₹4,999</del></div>
+              <button class="add-cart-btn">Add to Cart +</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-id="7" data-name="Chrono Smartwatch" data-category="wearables" data-price="5999" data-old-price="7999" data-image="product-7.png" data-rating="4.7" data-description="A modern smartwatch with fitness tracking, notifications and a vibrant display.">
+            <div class="product-image">
+              <img src="product-7.png" alt="Chrono Smartwatch">
+              <span class="product-badge">TRENDING</span>
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">WEARABLES</span>
+              <h3>Chrono Smartwatch</h3>
+              <div class="rating">★★★★★ <small>4.7</small></div>
+              <div class="product-price"><strong>₹5,999</strong><del>₹7,999</del></div>
+              <button class="add-cart-btn">Add to Cart +</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-id="8" data-name="PlayCore Gaming Console" data-category="gaming" data-price="44999" data-old-price="49999" data-image="product-8.png" data-rating="4.9" data-description="An immersive gaming console designed for smooth gameplay and entertainment.">
+            <div class="product-image">
+              <img src="product-8.png" alt="PlayCore Gaming Console">
+              <span class="product-badge">GAMER PICK</span>
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">GAMING</span>
+              <h3>PlayCore Gaming Console</h3>
+              <div class="rating">★★★★★ <small>4.9</small></div>
+              <div class="product-price"><strong>₹44,999</strong><del>₹49,999</del></div>
+              <button class="add-cart-btn">Add to Cart +</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-id="9" data-name="Mecha RGB Keyboard" data-category="accessories" data-price="4999" data-old-price="6499" data-image="product-9.png" data-rating="4.6" data-description="A mechanical keyboard with tactile switches, customizable lighting and a durable build.">
+            <div class="product-image">
+              <img src="product-9.png" alt="Mecha RGB Keyboard">
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">ACCESSORIES</span>
+              <h3>Mecha RGB Keyboard</h3>
+              <div class="rating">★★★★★ <small>4.6</small></div>
+              <div class="product-price"><strong>₹4,999</strong><del>₹6,499</del></div>
+              <button class="add-cart-btn">Add to Cart +</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-id="10" data-name="Phantom Gaming Mouse" data-category="accessories" data-price="1999" data-old-price="2999" data-image="product-10.png" data-rating="4.5" data-description="An ergonomic gaming mouse with adjustable sensitivity and customizable controls.">
+            <div class="product-image">
+              <img src="product-10.png" alt="Phantom Gaming Mouse">
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">ACCESSORIES</span>
+              <h3>Phantom Gaming Mouse</h3>
+              <div class="rating">★★★★★ <small>4.5</small></div>
+              <div class="product-price"><strong>₹1,999</strong><del>₹2,999</del></div>
+              <button class="add-cart-btn">Add to Cart +</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-id="11" data-name="BoomBox Bluetooth Speaker" data-category="audio" data-price="2999" data-old-price="3999" data-image="product-11.png" data-rating="4.6" data-description="A portable Bluetooth speaker with rich sound and a compact modern design.">
+            <div class="product-image">
+              <img src="product-11.png" alt="BoomBox Bluetooth Speaker">
+              <span class="product-badge">POPULAR</span>
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">AUDIO</span>
+              <h3>BoomBox Bluetooth Speaker</h3>
+              <div class="rating">★★★★★ <small>4.6</small></div>
+              <div class="product-price"><strong>₹2,999</strong><del>₹3,999</del></div>
+              <button class="add-cart-btn">Add to Cart +</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-id="12" data-name="Tab Pro 11" data-category="accessories" data-price="32999" data-old-price="37999" data-image="product-12.png" data-rating="4.7" data-description="A versatile tablet with a sharp display, powerful performance and lightweight design.">
+            <div class="product-image">
+              <img src="product-12.png" alt="Tab Pro 11">
+              <span class="product-badge">NEW</span>
+              <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">ACCESSORIES</span>
+              <h3>Tab Pro 11</h3>
+              <div class="rating">★★★★★ <small>4.7</small></div>
+              <div class="product-price"><strong>₹32,999</strong><del>₹37,999</del></div>
+              <button class="add-cart-btn">Add to Cart +</button>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="empty-state" id="emptyState" hidden>No products found. Try another search or category.</p>
+
+      </div>
+    </section>
+
+    <!-- PROMOTION -->
+    <section class="promo-section section" id="deals">
+      <div class="container">
+        <div class="promo-banner reveal">
+          <img src="promo-banner.png" alt="PIXORA promotional electronics collection">
+          <div class="promo-overlay"></div>
+          <div class="promo-content">
+            <span>THE PIXORA SPECIAL</span>
+            <h2>Big Technology.<br><em>Better Possibilities.</em></h2>
+            <p>Explore selected products and discover something extraordinary.</p>
+            <a href="#products" class="btn btn-primary">Shop the Collection ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY PIXORA -->
+    <section class="why-section section" id="about">
+      <div class="container">
+
+        <div class="section-heading centered reveal">
+          <span class="section-label">THE PIXORA DIFFERENCE</span>
+          <h2>More than just <em>technology.</em></h2>
+          <p>A shopping experience built around quality, convenience and trust.</p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <span>✦</span>
+            <h3>Curated Collection</h3>
+            <p>Discover carefully selected electronics for modern lifestyles.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <span>◈</span>
+            <h3>Quality First</h3>
+            <p>Explore products with a focus on quality and performance.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <span>⌁</span>
+            <h3>Easy Shopping</h3>
+            <p>Find, compare and explore products through a simple interface.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <span>◎</span>
+            <h3>Customer Focus</h3>
+            <p>Designed to make every step of shopping convenient.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section">
+      <div class="container newsletter-content reveal">
+        <div>
+          <span class="section-label">STAY IN THE LOOP</span>
+          <h2>Get the latest <em>updates.</em></h2>
+          <p>Discover new arrivals, product highlights and special offers.</p>
+        </div>
+
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+          <button type="submit">Subscribe ↗</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-main">
+
+        <div class="footer-brand">
+          <a href="#home"><img src="logo.png" alt="PIXORA"></a>
+          <p>Technology That Moves You.</p>
+          <span>Discover technology. Experience more.</span>
+        </div>
+
+        <div class="footer-links">
+          <h4>EXPLORE</h4>
+          <a href="#home">Home</a>
+          <a href="#categories">Categories</a>
+          <a href="#products">Shop Products</a>
+          <a href="#deals">Special Offers</a>
+        </div>
+
+        <div class="footer-links">
+          <h4>CUSTOMER CARE</h4>
+          <a href="#about">About PIXORA</a>
+          <a href="#contact">Contact</a>
+          <a href="#products">Shopping Guide</a>
+          <a href="#home">Back to Top</a>
+        </div>
+
+        <div class="footer-links">
+          <h4>FOLLOW US</h4>
+          <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook ↗</a>
+          <a href="https://youtube.com/" target="_blank" rel="noopener">YouTube ↗</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> PIXORA. ALL RIGHTS RESERVED.</span>
+        <span>BUILT FOR THE FUTURE.</span>
+        <span>DEMO WEBSITE BY <a href="https://echox.co.in">ECHOX</a></span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="modal-backdrop" id="cartBackdrop"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer-header">
+      <div>
+        <span class="section-label">YOUR SELECTION</span>
+        <h2>Shopping Cart</h2>
+      </div>
+      <button class="close-btn" id="closeCart" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Your cart is waiting for something special.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">₹0</strong>
+      </div>
+      <p>Shipping and taxes calculated at checkout.</p>
+      <button class="btn btn-primary checkout-btn" id="checkoutButton">Proceed to Checkout ↗</button>
+      <button class="continue-shopping" id="continueShopping">Continue Shopping</button>
+    </div>
+  </aside>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal-box product-modal-box">
+      <button class="close-btn modal-close" data-close="productModal">✕</button>
+      <div class="product-modal-content" id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal-box checkout-box">
+      <button class="close-btn modal-close" data-close="checkoutModal">✕</button>
+
+      <span class="section-label">PIXORA CHECKOUT</span>
+      <h2>Complete your order.</h2>
+      <p class="modal-subtitle">Enter your details to submit a demo order.</p>
+
+      <form id="checkoutForm">
+        <div class="form-group">
+          <label for="checkoutName">FULL NAME</label>
+          <input id="checkoutName" name="name" type="text" placeholder="Your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="checkoutEmail">EMAIL ADDRESS</label>
+          <input id="checkoutEmail" name="email" type="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="checkoutPhone">PHONE NUMBER</label>
+          <input id="checkoutPhone" name="phone" type="tel" placeholder="+91 0000000000" required>
+        </div>
+
+        <div class="form-group">
+          <label for="checkoutAddress">DELIVERY ADDRESS</label>
+          <textarea id="checkoutAddress" name="address" rows="3" placeholder="Enter your delivery address" required></textarea>
+        </div>
+
+        <div class="checkout-summary">
+          <span>Order total</span>
+          <strong id="checkoutTotal">₹0</strong>
+        </div>
+
+        <button type="submit" class="btn btn-primary checkout-submit">Place Demo Order ↗</button>
+        <p class="form-note">Demo checkout only. No payment will be collected.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ACCOUNT MODAL -->
+  <div class="modal" id="accountModal" aria-hidden="true">
+    <div class="modal-box account-box">
+      <button class="close-btn modal-close" data-close="accountModal">✕</button>
+
+      <span class="section-label">WELCOME TO PIXORA</span>
+      <h2>Your account.</h2>
+      <p class="modal-subtitle">This is a frontend account demonstration.</p>
+
+      <div class="account-tabs">
+        <button class="account-tab active" data-account="login">Login</button>
+        <button class="account-tab" data-account="register">Create Account</button>
+      </div>
+
+      <form id="accountForm">
+        <div class="form-group" id="accountNameGroup" hidden>
+          <label for="accountName">FULL NAME</label>
+          <input id="accountName" type="text" placeholder="Your name">
+        </div>
+
+        <div class="form-group">
+          <label for="accountEmail">EMAIL ADDRESS</label>
+          <input id="accountEmail" type="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="accountPassword">PASSWORD</label>
+          <input id="accountPassword" type="password" placeholder="Enter password" required minlength="6">
+        </div>
+
+        <button type="submit" class="btn btn-primary account-submit">Login ↗</button>
+        <p class="form-note">Demo interface only. No real authentication.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- WISHLIST MODAL -->
+  <div class="modal" id="wishlistModal" aria-hidden="true">
+    <div class="modal-box wishlist-box">
+      <button class="close-btn modal-close" data-close="wishlistModal">✕</button>
+      <span class="section-label">SAVED PRODUCTS</span>
+      <h2>Your Wishlist.</h2>
+      <div id="wishlistItems" class="wishlist-items"></div>
+    </div>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
